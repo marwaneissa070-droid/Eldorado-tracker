@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-03 23:45:09` EET
-- **Total Snapshots Logged:** `223` (7,804 seller-slot rows across `1` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-03 23:50:10` EET
+- **Total Snapshots Logged:** `224` (7,839 seller-slot rows across `1` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -31,8 +31,8 @@
 | 6 | Thursday | 10:00–10:59 | $9.21 | **65.71 EGP** | 79.27 EGP | 51.53 EGP | 4.17 | 12 |
 | 7 | Thursday | 15:00–15:59 | $9.21 | **65.59 EGP** | 80.68 EGP | 51.41 EGP | 4.58 | 12 |
 | 8 | Thursday | 09:00–09:59 | $9.01 | **56.05 EGP** | 79.27 EGP | 42.19 EGP | 4.42 | 12 |
-| 9 | Thursday | 12:00–12:59 | $8.79 | **45.89 EGP** | 55.62 EGP | 32.35 EGP | 3.58 | 12 |
-| 10 | Thursday | 22:00–22:59 | $8.79 | **45.73 EGP** | 55.62 EGP | 32.20 EGP | 5.08 | 12 |
+| 9 | Thursday | 23:00–23:59 | $8.80 | **45.99 EGP** | 55.62 EGP | 32.45 EGP | 3.64 | 11 |
+| 10 | Thursday | 12:00–12:59 | $8.79 | **45.89 EGP** | 55.62 EGP | 32.35 EGP | 3.58 | 12 |
 
 ### 4500 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
@@ -45,7 +45,7 @@
 | 6 | Thursday | 10:00–10:59 | $13.56 | **51.19 EGP** | 81.53 EGP | 30.32 EGP | 3.17 | 12 |
 | 7 | Thursday | 06:00–06:59 | $13.50 | **48.43 EGP** | 95.72 EGP | 27.65 EGP | 3.67 | 12 |
 | 8 | Thursday | 15:00–15:59 | $13.50 | **48.23 EGP** | 72.08 EGP | 27.46 EGP | 4.92 | 12 |
-| 9 | Thursday | 23:00–23:59 | $13.43 | **45.12 EGP** | 78.70 EGP | 24.45 EGP | 5.30 | 10 |
+| 9 | Thursday | 23:00–23:59 | $13.48 | **47.57 EGP** | 78.70 EGP | 26.82 EGP | 5.27 | 11 |
 | 10 | Thursday | 19:00–19:59 | $13.38 | **42.60 EGP** | 72.08 EGP | 22.01 EGP | 5.17 | 12 |
 
 ### 9000 V-Bucks
