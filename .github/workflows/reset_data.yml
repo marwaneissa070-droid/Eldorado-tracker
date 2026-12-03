@@ -1,0 +1,44 @@
+name: Reset or Archive Data
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Choose whether to archive old data first or delete permanently'
+        required: true
+        default: 'archive_and_clear'
+        type: choice
+        options:
+          - archive_and_clear
+          - delete_permanently
+
+permissions:
+  contents: write
+
+jobs:
+  reset:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Archive or clear logged data
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "archive_and_clear" ]; then
+            STAMP=$(date -u +"%Y-%m-%d_%H%M")
+            mkdir -p "archive/$STAMP"
+            [ -f market_week.csv ] && mv market_week.csv "archive/$STAMP/"
+            [ -d data ] && mv data "archive/$STAMP/"
+          else
+            rm -rf market_week.csv data/
+          fi
+          rm -f seller_state.json
+
+      - name: Commit changes
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Reset market data (${{ github.event.inputs.mode }})"
+            git push origin main
+          fi
