@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-03 12:30:10` EET
-- **Total Snapshots Logged:** `88` (3,079 seller-slot rows across `1` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-03 12:35:08` EET
+- **Total Snapshots Logged:** `89` (3,114 seller-slot rows across `1` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -15,7 +15,7 @@
 | 4 | Thursday | 08:00–08:59 | $4.45 | **60.60 EGP** | 62.81 EGP | 53.75 EGP | 4.75 | 12 |
 | 5 | Thursday | 09:00–09:59 | $4.42 | **59.06 EGP** | 62.81 EGP | 52.26 EGP | 2.83 | 12 |
 | 6 | Thursday | 10:00–10:59 | $4.26 | **51.46 EGP** | 59.97 EGP | 44.91 EGP | 2.83 | 12 |
-| 7 | Thursday | 12:00–12:59 | $3.99 | **38.89 EGP** | 39.16 EGP | 32.75 EGP | 4.57 | 7 |
+| 7 | Thursday | 12:00–12:59 | $4.00 | **38.92 EGP** | 39.16 EGP | 32.78 EGP | 4.00 | 8 |
 | 8 | Thursday | 11:00–11:59 | $3.93 | **35.69 EGP** | 39.16 EGP | 29.65 EGP | 2.75 | 12 |
 
 ### 2400 V-Bucks
@@ -27,8 +27,8 @@
 | 4 | Thursday | 08:00–08:59 | $9.22 | **66.06 EGP** | 79.27 EGP | 51.87 EGP | 4.00 | 12 |
 | 5 | Thursday | 10:00–10:59 | $9.21 | **65.71 EGP** | 79.27 EGP | 51.53 EGP | 4.17 | 12 |
 | 6 | Thursday | 09:00–09:59 | $9.01 | **56.05 EGP** | 79.27 EGP | 42.19 EGP | 4.42 | 12 |
-| 7 | Thursday | 11:00–11:59 | $8.74 | **43.44 EGP** | 55.62 EGP | 29.99 EGP | 4.50 | 12 |
-| 8 | Thursday | 12:00–12:59 | $8.73 | **42.65 EGP** | 55.62 EGP | 29.22 EGP | 4.57 | 7 |
+| 7 | Thursday | 12:00–12:59 | $8.75 | **43.62 EGP** | 55.62 EGP | 30.16 EGP | 4.25 | 8 |
+| 8 | Thursday | 11:00–11:59 | $8.74 | **43.44 EGP** | 55.62 EGP | 29.99 EGP | 4.50 | 12 |
 
 ### 4500 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
@@ -39,7 +39,7 @@
 | 4 | Thursday | 07:00–07:59 | $13.79 | **62.22 EGP** | 95.72 EGP | 41.00 EGP | 3.42 | 12 |
 | 5 | Thursday | 10:00–10:59 | $13.56 | **51.19 EGP** | 81.53 EGP | 30.32 EGP | 3.17 | 12 |
 | 6 | Thursday | 06:00–06:59 | $13.50 | **48.43 EGP** | 95.72 EGP | 27.65 EGP | 3.67 | 12 |
-| 7 | Thursday | 12:00–12:59 | $13.17 | **32.69 EGP** | 38.97 EGP | 12.42 EGP | 2.00 | 7 |
+| 7 | Thursday | 12:00–12:59 | $13.14 | **31.64 EGP** | 38.97 EGP | 11.41 EGP | 1.75 | 8 |
 | 8 | Thursday | 11:00–11:59 | $13.14 | **31.36 EGP** | 48.43 EGP | 11.14 EGP | 1.67 | 12 |
 
 ### 9000 V-Bucks
@@ -52,7 +52,7 @@
 | 5 | Thursday | 06:00–06:59 | $26.33 | **65.33 EGP** | 144.15 EGP | 24.80 EGP | 2.75 | 12 |
 | 6 | Thursday | 08:00–08:59 | $26.07 | **53.11 EGP** | 144.15 EGP | 12.99 EGP | 4.67 | 12 |
 | 7 | Thursday | 11:00–11:59 | $25.95 | **47.28 EGP** | 94.97 EGP | 7.34 EGP | 1.25 | 12 |
-| 8 | Thursday | 12:00–12:59 | $25.41 | **21.66 EGP** | 25.92 EGP | -17.44 EGP | 2.86 | 7 |
+| 8 | Thursday | 12:00–12:59 | $25.42 | **22.20 EGP** | 25.92 EGP | -16.92 EGP | 2.50 | 8 |
 
 ### 12500 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
@@ -61,7 +61,7 @@
 | 2 | Thursday | 05:00–05:59 | $32.60 | **-108.42 EGP** | -42.10 EGP | -158.59 EGP | 4.11 | 9 |
 | 3 | Thursday | 08:00–08:59 | $32.53 | **-111.70 EGP** | -89.39 EGP | -161.76 EGP | 4.17 | 12 |
 | 4 | Thursday | 07:00–07:59 | $32.43 | **-116.23 EGP** | -89.39 EGP | -166.15 EGP | 3.50 | 12 |
-| 5 | Thursday | 12:00–12:59 | $32.41 | **-117.23 EGP** | -89.39 EGP | -167.11 EGP | 2.43 | 7 |
-| 6 | Thursday | 11:00–11:59 | $32.39 | **-118.40 EGP** | -89.39 EGP | -168.24 EGP | 1.17 | 12 |
+| 5 | Thursday | 11:00–11:59 | $32.39 | **-118.40 EGP** | -89.39 EGP | -168.24 EGP | 1.17 | 12 |
+| 6 | Thursday | 12:00–12:59 | $32.27 | **-124.03 EGP** | -89.39 EGP | -173.69 EGP | 2.12 | 8 |
 | 7 | Thursday | 10:00–10:59 | $32.16 | **-129.04 EGP** | -89.39 EGP | -178.54 EGP | 3.42 | 12 |
 | 8 | Thursday | 09:00–09:59 | $32.00 | **-136.57 EGP** | -89.87 EGP | -185.82 EGP | 3.75 | 12 |
