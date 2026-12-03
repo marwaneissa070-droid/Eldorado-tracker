@@ -1,0 +1,23 @@
+name: Eldorado 5-Min Market Logger
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run market snapshot
+        run: python tracker.py
+      - name: Commit snapshot
+        run: |
+          git config user.name "MarketBot"
+          git config user.email "bot@users.noreply.github.com"
+          git add market_week.csv seller_state.json
+          git diff --staged --quiet || git commit -m "Log snapshot"
+          git push
