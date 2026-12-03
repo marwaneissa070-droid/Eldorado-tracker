@@ -4,16 +4,13 @@ import os
 import re
 from datetime import datetime, timezone, timedelta
 import urllib.request
-import urllib.error
-import urllib.parse
 
-BASE_URL = "https://www.eldorado.gg/api/predefinedOffers"
+BASE_URL = "https://www.eldorado.gg/api/predefinedOffers/augmentedGame"
 CSV_FILE = "market_week.csv"
 STATE_FILE = "seller_state.json"
 
-PAGE1_OTHER_COUNT = 6  # 1 Featured + 6 Other sellers = 7 sellers on Page 1
+TARGET_PACKS = [800, 2400, 4500, 9000, 12500]
 SELLER_FEE = 0.05
-TARGET_PACKS = {800, 2400, 4500, 9000, 12500}
 PACK_COSTS_EGP = {
     800: 150.0,
     2400: 370.0,
@@ -44,17 +41,6 @@ HEADERS = [
     "USDC_Profit_EGP",
 ]
 
-QUERY_PROBES = [
-    lambda a, v, oid: f"{BASE_URL}/game?gameId=16&category=TopUp&te_v0={urllib.parse.quote(v)}&pageIndex=1&pageSize=24",
-    lambda a, v, oid: f"{BASE_URL}/game?gameId=16&category=TopUp&queryAttributes%5B{urllib.parse.quote(a)}%5D={urllib.parse.quote(v)}&pageIndex=1&pageSize=24",
-    lambda a, v, oid: f"{BASE_URL}/game?gameId=16&category=TopUp&queryAttributes.{urllib.parse.quote(a)}={urllib.parse.quote(v)}&pageIndex=1&pageSize=24",
-    lambda a, v, oid: f"{BASE_URL}/game?gameId=16&category=TopUp&queryAttributes={urllib.parse.quote(json.dumps({a: v}))}&pageIndex=1&pageSize=24",
-    lambda a, v, oid: f"{BASE_URL}/game?gameId=16&category=TopUp&queryAttributes%5B0%5D.Key={urllib.parse.quote(a)}&queryAttributes%5B0%5D.Value={urllib.parse.quote(v)}&pageIndex=1&pageSize=24",
-    lambda a, v, oid: f"{BASE_URL}/game?gameId=16&category=TopUp&attributes%5B{urllib.parse.quote(a)}%5D={urllib.parse.quote(v)}&pageIndex=1&pageSize=24",
-    lambda a, v, oid: f"{BASE_URL}/game?gameId=16&category=TopUp&attributeId={urllib.parse.quote(a)}&attributeValueId={urllib.parse.quote(v)}&pageIndex=1&pageSize=24",
-    lambda a, v, oid: f"{BASE_URL}/{urllib.parse.quote(oid)}/otherOffers?pageIndex=1&pageSize=24",
-]
-
 
 def get_json(url: str) -> dict:
     req = urllib.request.Request(
@@ -66,19 +52,6 @@ def get_json(url: str) -> dict:
     )
     with urllib.request.urlopen(req, timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
-
-
-def get_vbucks_attr(offer: dict):
-    for attr in offer.get("attributes") or []:
-        if attr.get("id") == "fortnite-v-bucks":
-            vals = attr.get("values") or []
-            if vals:
-                val_id = str(vals[0].get("id") or "")
-                label = str(vals[0].get("name") or val_id)
-                digits = re.sub(r"[^\d]", "", label)
-                vb = int(digits) if digits else 0
-                return vb, "fortnite-v-bucks", val_id
-    return 0, "", ""
 
 
 def parse_deliv_min(raw: str):
@@ -95,25 +68,25 @@ def parse_deliv_min(raw: str):
 
 
 def parse_seller_item(item: dict) -> dict:
-    offer = item.get("offer") or {}
+    offer = item.get("offer") if isinstance(item.get("offer"), dict) else item
     px_obj = offer.get("pricePerUnitInUSD") or offer.get("pricePerUnit") or {}
     price = float(px_obj.get("amount") or 0)
-    user = item.get("user") or {}
-    ui = item.get("userOrderInfo") or {}
-    dt = item.get("deliveryTime") or {}
+    user = item.get("user") or offer.get("user") or {}
+    ui = item.get("userOrderInfo") or offer.get("userOrderInfo") or {}
+    dt = item.get("deliveryTime") or offer.get("deliveryTime") or {}
     deliv_raw = (
         dt.get("deliveryTimeMedian")
         or dt.get("expectedTime")
         or offer.get("guaranteedDeliveryTime")
         or ""
     )
+    score = ui.get("reviewScore")
     return {
         "id": str(offer.get("id") or ""),
-        "state": str(offer.get("offerState") or ""),
         "seller": str(user.get("username") or "?"),
         "price": round(price, 5),
         "deliv_min": parse_deliv_min(deliv_raw),
-        "score": ui.get("reviewScore", ""),
+        "score": round(float(score), 2) if score is not None else "",
         "reviews": ui.get("ratingCount", ""),
     }
 
@@ -143,42 +116,12 @@ def main():
         except Exception:
             prev_state = {}
 
-    # 1. Fetch the Featured Top 1 seller for each target pack
-    base = get_json(f"{BASE_URL}/game?gameId=16&category=TopUp&pageIndex=1&pageSize=50")
-    featured_by_pack = {}
-    for item in base.get("results") or []:
-        offer = item.get("offer") or {}
-        if offer.get("offerState") != "Active":
-            continue
-        vb, attr_id, val_id = get_vbucks_attr(offer)
-        if vb in TARGET_PACKS and val_id:
-            featured_by_pack[vb] = {
-                "attr_id": attr_id,
-                "val_id": val_id,
-                "seller_info": parse_seller_item(item),
-            }
-
-    # 2. Detect the endpoint/query that returns the full list of "Other sellers"
-    chosen_probe = None
-    sample_vb = sorted(featured_by_pack.keys())[0]
-    sample_meta = featured_by_pack[sample_vb]
-    for probe_fn in QUERY_PROBES:
-        url = probe_fn(sample_meta["attr_id"], sample_meta["val_id"], sample_meta["seller_info"]["id"])
-        try:
-            data = get_json(url)
-            res = data.get("results") or []
-            if len(res) > 1:
-                chosen_probe = probe_fn
-                break
-        except Exception:
-            continue
-
-    # 3. Overwrite CSV if it only contains the earlier single-seller test rows
+    # Overwrite if CSV only contains the earlier single-run bad test rows
     write_header = True
     if os.path.exists(CSV_FILE):
         with open(CSV_FILE, "r", encoding="utf-8") as f:
             lines = [ln for ln in f.readlines() if ln.strip()]
-        if len(lines) > 15:
+        if len(lines) > 100:
             write_header = False
 
     mode = "w" if write_header else "a"
@@ -190,40 +133,53 @@ def main():
         if write_header:
             writer.writerow(HEADERS)
 
-        for vb in sorted(featured_by_pack.keys()):
-            meta = featured_by_pack[vb]
-            top1 = meta["seller_info"]
-            other_sellers = []
-            total_competitors = 1
+        for vb in TARGET_PACKS:
+            val_param = f"{vb}vbucks"
 
-            if chosen_probe:
-                url = chosen_probe(meta["attr_id"], meta["val_id"], top1["id"])
-                try:
-                    data = get_json(url)
-                    raw_list = data.get("results") or []
-                    active_others = []
-                    for it in raw_list:
-                        parsed = parse_seller_item(it)
-                        if parsed["state"] != "Active" or parsed["price"] <= 0:
-                            continue
-                        if parsed["id"] == top1["id"]:
-                            continue
-                        active_others.append(parsed)
+            # 1. Featured Top 1 Seller
+            top_url = (
+                f"{BASE_URL}/topOffer?gameId=16&category=TopUp"
+                f"&pageSize=1&fortnite-v-bucks={val_param}&useNewTopUpScores=true"
+            )
+            top_data = get_json(top_url)
+            top_results = top_data.get("results")
+            if isinstance(top_results, list) and top_results:
+                top_item = top_results[0]
+            elif isinstance(top_data, dict) and (top_data.get("offer") or top_data.get("id")):
+                top_item = top_data
+            else:
+                top_item = None
 
-                    rc = int(data.get("recordCount") or 0)
-                    total_competitors = max(rc, len(active_others) + 1)
-                    other_sellers = active_others[:PAGE1_OTHER_COUNT]
-                except Exception as e:
-                    print(f"Warning: other sellers fetch failed for {vb}: {e}")
+            top1 = parse_seller_item(top_item) if top_item else None
 
-            # Build the 7 Page-1 slots: Slot 1 = Featured Top 1, Slots 2..7 = Page 1 Other Sellers
-            page1_slots = [("Top1_Featured", top1)] + [
-                ("Page1_Other", s) for s in other_sellers
-            ]
+            # 2. Page-1 Other Sellers (6 rows below Featured)
+            rem_url = (
+                f"{BASE_URL}/remainingOffers?gameId=16&category=TopUp"
+                f"&pageIndex=1&pageSize=6&fortnite-v-bucks={val_param}&useNewTopUpScores=true"
+            )
+            rem_data = get_json(rem_url)
+            rem_results = rem_data.get("results") or []
+            other_count = int(rem_data.get("recordCount") or len(rem_results))
+            total_competitors = other_count + (1 if top1 and top1["price"] > 0 else 0)
+
+            slots = []
+            if top1 and top1["price"] > 0:
+                slots.append(("Top1_Featured", top1))
+
+            for item in rem_results:
+                parsed = parse_seller_item(item)
+                if parsed["price"] <= 0:
+                    continue
+                if top1 and parsed["id"] == top1["id"]:
+                    continue
+                slots.append(("Page1_Other", parsed))
+                if len(slots) >= 7:
+                    break
+
             prev_slots = prev_state.get(str(vb), [])
             cur_slot_ids = []
 
-            for idx, (role, s) in enumerate(page1_slots, start=1):
+            for idx, (role, s) in enumerate(slots, start=1):
                 cur_slot_ids.append(s["id"])
                 changed = (
                     1
@@ -257,10 +213,7 @@ def main():
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(new_state, f, indent=2)
 
-    print(
-        f"Logged {rows_written} Page-1 seller slots across {len(featured_by_pack)} packs "
-        f"(other_sellers_probe={'OK' if chosen_probe else 'NONE'}) at {ts_str} EET"
-    )
+    print(f"Logged {rows_written} Page-1 seller slots across {len(TARGET_PACKS)} packs at {ts_str} EET")
 
 
 if __name__ == "__main__":
