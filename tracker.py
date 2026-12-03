@@ -1,11 +1,14 @@
 import csv
+import gzip
+import http.client
 import json
 import os
 import re
+import time
 from datetime import datetime, timezone, timedelta
-import urllib.request
 
-BASE_URL = "https://www.eldorado.gg/api/predefinedOffers/augmentedGame"
+HOST = "www.eldorado.gg"
+BASE_PATH = "/api/predefinedOffers/augmentedGame"
 CSV_FILE = "market_week.csv"
 STATE_FILE = "seller_state.json"
 
@@ -41,17 +44,59 @@ HEADERS = [
     "USDC_Profit_EGP",
 ]
 
+REQ_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Encoding": "gzip",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Referer": "https://www.eldorado.gg/",
+    "Connection": "keep-alive",
+}
 
-def get_json(url: str) -> dict:
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-            "Accept": "application/json",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+
+class EldoradoClient:
+    def __init__(self, host: str = HOST, timeout: int = 25):
+        self.host = host
+        self.timeout = timeout
+        self.conn = None
+
+    def _connect(self):
+        self.close()
+        self.conn = http.client.HTTPSConnection(self.host, timeout=self.timeout)
+
+    def close(self):
+        if self.conn is not None:
+            try:
+                self.conn.close()
+            except Exception:
+                pass
+            self.conn = None
+
+    def get_json(self, path: str, retries: int = 4) -> dict:
+        last_err = None
+        for attempt in range(1, retries + 1):
+            try:
+                if self.conn is None:
+                    self._connect()
+                self.conn.request("GET", path, headers=REQ_HEADERS)
+                resp = self.conn.getresponse()
+                raw = resp.read()
+                if resp.getheader("Content-Encoding", "").lower() == "gzip":
+                    raw = gzip.decompress(raw)
+                if resp.status == 200:
+                    return json.loads(raw.decode("utf-8"))
+                last_err = RuntimeError(f"HTTP {resp.status} for {path}")
+                self.close()
+            except Exception as e:
+                last_err = e
+                self.close()
+
+            if attempt < retries:
+                sleep_s = 2 ** attempt
+                print(f"Retry {attempt}/{retries - 1} for {path} after {type(last_err).__name__} (waiting {sleep_s}s)...")
+                time.sleep(sleep_s)
+
+        raise last_err
 
 
 def parse_deliv_min(raw: str):
@@ -125,93 +170,106 @@ def main():
             write_header = False
 
     mode = "w" if write_header else "a"
-    new_state = {}
+    new_state = dict(prev_state)
     rows_written = 0
+    client = EldoradoClient()
 
-    with open(CSV_FILE, mode, newline="", encoding="utf-8") as f:
-        writer = csv.writer(f)
-        if write_header:
-            writer.writerow(HEADERS)
+    try:
+        with open(CSV_FILE, mode, newline="", encoding="utf-8") as f:
+            writer = csv.writer(f)
+            if write_header:
+                writer.writerow(HEADERS)
 
-        for vb in TARGET_PACKS:
-            val_param = f"{vb}vbucks"
+            for vb in TARGET_PACKS:
+                val_param = f"{vb}vbucks"
+                try:
+                    top_path = (
+                        f"{BASE_PATH}/topOffer?gameId=16&category=TopUp"
+                        f"&pageSize=1&fortnite-v-bucks={val_param}&useNewTopUpScores=true"
+                    )
+                    top_data = client.get_json(top_path)
+                    time.sleep(0.35)
 
-            top_url = (
-                f"{BASE_URL}/topOffer?gameId=16&category=TopUp"
-                f"&pageSize=1&fortnite-v-bucks={val_param}&useNewTopUpScores=true"
-            )
-            top_data = get_json(top_url)
-            top_results = top_data.get("results")
-            if isinstance(top_results, list) and top_results:
-                top_item = top_results[0]
-            elif isinstance(top_data, dict) and (top_data.get("offer") or top_data.get("id")):
-                top_item = top_data
-            else:
-                top_item = None
-
-            top1 = parse_seller_item(top_item) if top_item else None
-
-            rem_url = (
-                f"{BASE_URL}/remainingOffers?gameId=16&category=TopUp"
-                f"&pageIndex=1&pageSize=6&fortnite-v-bucks={val_param}&useNewTopUpScores=true"
-            )
-            rem_data = get_json(rem_url)
-            rem_results = rem_data.get("results") or []
-            other_count = int(rem_data.get("recordCount") or len(rem_results))
-            total_competitors = other_count + (1 if top1 and top1["price"] > 0 else 0)
-
-            slots = []
-            if top1 and top1["price"] > 0:
-                slots.append(("Top1_Featured", top1))
-
-            for item in rem_results:
-                parsed = parse_seller_item(item)
-                if parsed["price"] <= 0:
+                    rem_path = (
+                        f"{BASE_PATH}/remainingOffers?gameId=16&category=TopUp"
+                        f"&pageIndex=1&pageSize=6&fortnite-v-bucks={val_param}&useNewTopUpScores=true"
+                    )
+                    rem_data = client.get_json(rem_path)
+                    time.sleep(0.35)
+                except Exception as e:
+                    print(f"Skipping {vb} V-Bucks after retries failed: {e}")
                     continue
-                if top1 and parsed["id"] == top1["id"]:
-                    continue
-                slots.append(("Page1_Other", parsed))
-                if len(slots) >= 7:
-                    break
 
-            prev_slots = prev_state.get(str(vb), [])
-            cur_slot_ids = []
+                top_results = top_data.get("results")
+                if isinstance(top_results, list) and top_results:
+                    top_item = top_results[0]
+                elif isinstance(top_data, dict) and (top_data.get("offer") or top_data.get("id")):
+                    top_item = top_data
+                else:
+                    top_item = None
 
-            for idx, (role, s) in enumerate(slots, start=1):
-                cur_slot_ids.append(s["id"])
-                changed = (
-                    1
-                    if (len(prev_slots) >= idx and prev_slots[idx - 1] != s["id"])
-                    else 0
-                )
-                writer.writerow(
-                    [
-                        ts_str,
-                        day_name,
-                        now.hour,
-                        now.minute,
-                        vb,
-                        idx,
-                        role,
-                        s["seller"],
-                        s["price"],
-                        s["deliv_min"],
-                        s["score"],
-                        s["reviews"],
-                        total_competitors,
-                        changed,
-                        profit_egp(s["price"], vb, PAYONEER),
-                        profit_egp(s["price"], vb, USDC),
-                    ]
-                )
-                rows_written += 1
+                top1 = parse_seller_item(top_item) if top_item else None
+                rem_results = rem_data.get("results") or []
+                other_count = int(rem_data.get("recordCount") or len(rem_results))
+                total_competitors = other_count + (1 if top1 and top1["price"] > 0 else 0)
 
-            new_state[str(vb)] = cur_slot_ids
+                slots = []
+                if top1 and top1["price"] > 0:
+                    slots.append(("Top1_Featured", top1))
+
+                for item in rem_results:
+                    parsed = parse_seller_item(item)
+                    if parsed["price"] <= 0:
+                        continue
+                    if top1 and parsed["id"] == top1["id"]:
+                        continue
+                    slots.append(("Page1_Other", parsed))
+                    if len(slots) >= 7:
+                        break
+
+                prev_slots = prev_state.get(str(vb), [])
+                cur_slot_ids = []
+
+                for idx, (role, s) in enumerate(slots, start=1):
+                    cur_slot_ids.append(s["id"])
+                    changed = (
+                        1
+                        if (len(prev_slots) >= idx and prev_slots[idx - 1] != s["id"])
+                        else 0
+                    )
+                    writer.writerow(
+                        [
+                            ts_str,
+                            day_name,
+                            now.hour,
+                            now.minute,
+                            vb,
+                            idx,
+                            role,
+                            s["seller"],
+                            s["price"],
+                            s["deliv_min"],
+                            s["score"],
+                            s["reviews"],
+                            total_competitors,
+                            changed,
+                            profit_egp(s["price"], vb, PAYONEER),
+                            profit_egp(s["price"], vb, USDC),
+                        ]
+                    )
+                    rows_written += 1
+
+                new_state[str(vb)] = cur_slot_ids
+    finally:
+        client.close()
+
+    if rows_written == 0:
+        raise RuntimeError("No packs could be fetched in this run.")
 
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(new_state, f, indent=2)
 
-    print(f"Logged {rows_written} Page-1 seller slots across {len(TARGET_PACKS)} packs at {ts_str} EET")
+    print(f"Logged {rows_written} Page-1 seller slots at {ts_str} EET")
 
 
 if __name__ == "__main__":
