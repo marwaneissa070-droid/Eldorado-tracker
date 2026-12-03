@@ -116,12 +116,12 @@ def main():
         except Exception:
             prev_state = {}
 
-    # Overwrite if CSV only contains the earlier single-run bad test rows
+    expected_header = ",".join(HEADERS)
     write_header = True
     if os.path.exists(CSV_FILE):
         with open(CSV_FILE, "r", encoding="utf-8") as f:
-            lines = [ln for ln in f.readlines() if ln.strip()]
-        if len(lines) > 100:
+            lines = [ln.strip() for ln in f.readlines() if ln.strip()]
+        if lines and lines[0] == expected_header and len(lines) > 1:
             write_header = False
 
     mode = "w" if write_header else "a"
@@ -136,7 +136,6 @@ def main():
         for vb in TARGET_PACKS:
             val_param = f"{vb}vbucks"
 
-            # 1. Featured Top 1 Seller
             top_url = (
                 f"{BASE_URL}/topOffer?gameId=16&category=TopUp"
                 f"&pageSize=1&fortnite-v-bucks={val_param}&useNewTopUpScores=true"
@@ -152,7 +151,6 @@ def main():
 
             top1 = parse_seller_item(top_item) if top_item else None
 
-            # 2. Page-1 Other Sellers (6 rows below Featured)
             rem_url = (
                 f"{BASE_URL}/remainingOffers?gameId=16&category=TopUp"
                 f"&pageIndex=1&pageSize=6&fortnite-v-bucks={val_param}&useNewTopUpScores=true"
