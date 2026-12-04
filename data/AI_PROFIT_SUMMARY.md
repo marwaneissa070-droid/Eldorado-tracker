@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-04 19:15:08` EET
-- **Total Snapshots Logged:** `457` (15,993 seller-slot rows across `2` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-04 19:20:08` EET
+- **Total Snapshots Logged:** `458` (16,028 seller-slot rows across `2` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -12,7 +12,7 @@
 | 1 | Friday | 12:00–12:59 | $4.76 | **75.30 EGP** | 109.16 EGP | 67.97 EGP | 3.92 | 12 |
 | 2 | Friday | 06:00–06:59 | $4.67 | **70.61 EGP** | 86.46 EGP | 63.43 EGP | 3.00 | 12 |
 | 3 | Thursday | 05:00–05:59 | $4.53 | **64.12 EGP** | 65.17 EGP | 57.15 EGP | 2.67 | 9 |
-| 4 | Friday | 19:00–19:59 | $4.50 | **62.57 EGP** | 62.81 EGP | 55.65 EGP | 3.00 | 4 |
+| 4 | Friday | 19:00–19:59 | $4.49 | **62.43 EGP** | 62.81 EGP | 55.52 EGP | 2.40 | 5 |
 | 5 | Thursday | 07:00–07:59 | $4.48 | **62.06 EGP** | 65.65 EGP | 55.16 EGP | 3.25 | 12 |
 | 6 | Friday | 10:00–10:59 | $4.47 | **61.35 EGP** | 62.81 EGP | 54.47 EGP | 2.92 | 12 |
 | 7 | Thursday | 06:00–06:59 | $4.46 | **61.15 EGP** | 62.81 EGP | 54.28 EGP | 2.00 | 12 |
@@ -69,8 +69,8 @@
 | 2 | Friday | 11:00–11:59 | $34.87 | **-0.84 EGP** | 218.00 EGP | -54.51 EGP | 2.83 | 12 |
 | 3 | Friday | 16:00–16:59 | $33.69 | **-56.84 EGP** | 99.30 EGP | -108.69 EGP | 2.33 | 12 |
 | 4 | Friday | 09:00–09:59 | $33.57 | **-62.40 EGP** | 4.72 EGP | -114.07 EGP | 3.67 | 12 |
-| 5 | Friday | 19:00–19:59 | $33.41 | **-70.00 EGP** | 4.72 EGP | -121.43 EGP | 1.75 | 4 |
-| 6 | Friday | 10:00–10:59 | $33.35 | **-73.00 EGP** | 218.00 EGP | -124.32 EGP | 4.67 | 12 |
+| 5 | Friday | 10:00–10:59 | $33.35 | **-73.00 EGP** | 218.00 EGP | -124.32 EGP | 4.67 | 12 |
+| 6 | Friday | 19:00–19:59 | $33.09 | **-84.94 EGP** | 4.72 EGP | -135.88 EGP | 2.40 | 5 |
 | 7 | Friday | 18:00–18:59 | $33.01 | **-89.15 EGP** | 4.72 EGP | -139.96 EGP | 2.58 | 12 |
 | 8 | Friday | 13:00–13:59 | $32.87 | **-95.46 EGP** | 4.72 EGP | -146.05 EGP | 3.42 | 12 |
 | 9 | Friday | 01:00–01:59 | $32.72 | **-102.52 EGP** | -65.75 EGP | -152.88 EGP | 2.92 | 12 |
