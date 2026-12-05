@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-05 04:05:07` EET
-- **Total Snapshots Logged:** `563` (19,703 seller-slot rows across `3` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-05 04:10:08` EET
+- **Total Snapshots Logged:** `564` (19,738 seller-slot rows across `3` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -53,10 +53,10 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Friday | 12:00–12:59 | $28.86 | **185.06 EGP** | 238.73 EGP | 140.63 EGP | 4.58 | 12 |
 | 2 | Friday | 08:00–08:59 | $28.29 | **157.75 EGP** | 215.09 EGP | 114.21 EGP | 1.75 | 12 |
-| 3 | Saturday | 04:00–04:59 | $28.00 | **144.15 EGP** | 144.15 EGP | 101.06 EGP | 4.00 | 2 |
-| 4 | Thursday | 05:00–05:59 | $27.84 | **136.79 EGP** | 191.44 EGP | 93.94 EGP | 3.67 | 9 |
-| 5 | Friday | 10:00–10:59 | $27.47 | **119.24 EGP** | 144.15 EGP | 76.96 EGP | 3.58 | 12 |
-| 6 | Friday | 20:00–20:59 | $27.40 | **115.93 EGP** | 144.15 EGP | 73.76 EGP | 4.42 | 12 |
+| 3 | Thursday | 05:00–05:59 | $27.84 | **136.79 EGP** | 191.44 EGP | 93.94 EGP | 3.67 | 9 |
+| 4 | Friday | 10:00–10:59 | $27.47 | **119.24 EGP** | 144.15 EGP | 76.96 EGP | 3.58 | 12 |
+| 5 | Friday | 20:00–20:59 | $27.40 | **115.93 EGP** | 144.15 EGP | 73.76 EGP | 4.42 | 12 |
+| 6 | Saturday | 04:00–04:59 | $27.37 | **114.36 EGP** | 144.15 EGP | 72.23 EGP | 4.00 | 3 |
 | 7 | Saturday | 03:00–03:59 | $27.36 | **113.81 EGP** | 215.09 EGP | 71.70 EGP | 5.25 | 12 |
 | 8 | Friday | 11:00–11:59 | $27.36 | **113.76 EGP** | 146.04 EGP | 71.66 EGP | 4.67 | 12 |
 | 9 | Friday | 09:00–09:59 | $27.24 | **108.17 EGP** | 215.09 EGP | 66.25 EGP | 2.67 | 12 |
