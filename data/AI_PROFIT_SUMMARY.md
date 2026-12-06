@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-06 09:55:09` EET
-- **Total Snapshots Logged:** `920` (32,197 seller-slot rows across `4` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-06 10:00:12` EET
+- **Total Snapshots Logged:** `921` (32,232 seller-slot rows across `4` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -59,8 +59,8 @@
 | 6 | Sunday | 04:00–04:59 | $48.16 | **1097.46 EGP** | 1936.48 EGP | 1023.34 EGP | 2.83 | 12 |
 | 7 | Saturday | 23:00–23:59 | $48.07 | **1093.28 EGP** | 1463.57 EGP | 1019.30 EGP | 3.17 | 12 |
 | 8 | Saturday | 22:00–22:59 | $47.62 | **1072.24 EGP** | 1463.57 EGP | 998.94 EGP | 3.58 | 12 |
-| 9 | Sunday | 03:00–03:59 | $44.98 | **947.17 EGP** | 1936.48 EGP | 877.94 EGP | 4.25 | 12 |
-| 10 | Sunday | 02:00–02:59 | $39.07 | **667.88 EGP** | 1184.08 EGP | 607.74 EGP | 1.50 | 12 |
+| 9 | Sunday | 10:00–10:59 | $45.79 | **985.46 EGP** | 985.46 EGP | 914.98 EGP | 0.00 | 1 |
+| 10 | Sunday | 03:00–03:59 | $44.98 | **947.17 EGP** | 1936.48 EGP | 877.94 EGP | 4.25 | 12 |
 
 ### 12500 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
@@ -71,7 +71,7 @@
 | 4 | Sunday | 09:00–09:59 | $55.86 | **991.84 EGP** | 1187.47 EGP | 905.86 EGP | 4.17 | 12 |
 | 5 | Sunday | 00:00–00:59 | $55.17 | **958.89 EGP** | 1045.59 EGP | 873.99 EGP | 1.25 | 12 |
 | 6 | Sunday | 07:00–07:59 | $55.02 | **952.08 EGP** | 1187.47 EGP | 867.39 EGP | 3.00 | 12 |
-| 7 | Sunday | 04:00–04:59 | $54.58 | **931.07 EGP** | 1187.47 EGP | 847.07 EGP | 2.83 | 12 |
-| 8 | Saturday | 23:00–23:59 | $53.66 | **887.40 EGP** | 951.01 EGP | 804.82 EGP | 3.25 | 12 |
-| 9 | Sunday | 03:00–03:59 | $52.11 | **814.36 EGP** | 1187.47 EGP | 734.15 EGP | 3.75 | 12 |
-| 10 | Sunday | 01:00–01:59 | $51.66 | **793.29 EGP** | 1045.59 EGP | 713.77 EGP | 2.83 | 12 |
+| 7 | Sunday | 10:00–10:59 | $55.00 | **951.01 EGP** | 951.01 EGP | 866.36 EGP | 4.00 | 1 |
+| 8 | Sunday | 04:00–04:59 | $54.58 | **931.07 EGP** | 1187.47 EGP | 847.07 EGP | 2.83 | 12 |
+| 9 | Saturday | 23:00–23:59 | $53.66 | **887.40 EGP** | 951.01 EGP | 804.82 EGP | 3.25 | 12 |
+| 10 | Sunday | 03:00–03:59 | $52.11 | **814.36 EGP** | 1187.47 EGP | 734.15 EGP | 3.75 | 12 |
