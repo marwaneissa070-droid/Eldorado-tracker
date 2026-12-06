@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-06 15:05:13` EET
-- **Total Snapshots Logged:** `982` (34,367 seller-slot rows across `4` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-06 15:10:08` EET
+- **Total Snapshots Logged:** `983` (34,402 seller-slot rows across `4` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -60,7 +60,7 @@
 | 7 | Sunday | 11:00–11:59 | $53.24 | **1337.77 EGP** | 1936.48 EGP | 1255.84 EGP | 2.17 | 12 |
 | 8 | Sunday | 07:00–07:59 | $52.98 | **1325.25 EGP** | 1936.48 EGP | 1243.71 EGP | 1.33 | 12 |
 | 9 | Sunday | 08:00–08:59 | $50.24 | **1195.79 EGP** | 1420.54 EGP | 1118.46 EGP | 3.50 | 12 |
-| 10 | Sunday | 15:00–15:59 | $49.90 | **1179.83 EGP** | 1179.83 EGP | 1103.02 EGP | 2.00 | 2 |
+| 10 | Sunday | 09:00–09:59 | $49.29 | **1150.90 EGP** | 1936.48 EGP | 1075.04 EGP | 3.58 | 12 |
 
 ### 12500 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
@@ -68,7 +68,7 @@
 | 1 | Sunday | 12:00–12:59 | $67.62 | **1547.71 EGP** | 1660.38 EGP | 1443.64 EGP | 5.08 | 12 |
 | 2 | Sunday | 11:00–11:59 | $61.04 | **1236.45 EGP** | 1660.38 EGP | 1142.51 EGP | 3.42 | 12 |
 | 3 | Sunday | 05:00–05:59 | $59.77 | **1176.83 EGP** | 1211.11 EGP | 1084.83 EGP | 3.83 | 12 |
-| 4 | Sunday | 15:00–15:59 | $59.00 | **1140.18 EGP** | 1187.47 EGP | 1049.37 EGP | 2.50 | 2 |
+| 4 | Sunday | 15:00–15:59 | $58.67 | **1124.41 EGP** | 1187.47 EGP | 1034.12 EGP | 2.33 | 3 |
 | 5 | Sunday | 13:00–13:59 | $58.37 | **1110.42 EGP** | 1660.38 EGP | 1020.58 EGP | 2.67 | 12 |
 | 6 | Sunday | 14:00–14:59 | $58.33 | **1108.37 EGP** | 1187.47 EGP | 1018.60 EGP | 3.83 | 12 |
 | 7 | Sunday | 10:00–10:59 | $58.16 | **1100.61 EGP** | 1612.61 EGP | 1011.09 EGP | 2.33 | 12 |
