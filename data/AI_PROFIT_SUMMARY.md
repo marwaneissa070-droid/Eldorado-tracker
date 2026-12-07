@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-07 03:05:08` EET
-- **Total Snapshots Logged:** `1126` (39,407 seller-slot rows across `5` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-07 03:10:09` EET
+- **Total Snapshots Logged:** `1127` (39,442 seller-slot rows across `5` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -12,9 +12,9 @@
 | 1 | Sunday | 04:00–04:59 | $13.23 | **475.82 EGP** | 1268.73 EGP | 455.45 EGP | 1.75 | 12 |
 | 2 | Sunday | 12:00–12:59 | $9.40 | **294.50 EGP** | 464.78 EGP | 280.03 EGP | 4.17 | 12 |
 | 3 | Sunday | 03:00–03:59 | $8.84 | **267.88 EGP** | 1268.73 EGP | 254.28 EGP | 4.58 | 12 |
-| 4 | Monday | 03:00–03:59 | $8.50 | **251.98 EGP** | 275.62 EGP | 238.89 EGP | 4.00 | 2 |
-| 5 | Sunday | 16:00–16:59 | $8.48 | **251.19 EGP** | 322.91 EGP | 238.13 EGP | 4.42 | 12 |
-| 6 | Sunday | 11:00–11:59 | $8.37 | **245.87 EGP** | 346.08 EGP | 232.98 EGP | 3.50 | 12 |
+| 4 | Sunday | 16:00–16:59 | $8.48 | **251.19 EGP** | 322.91 EGP | 238.13 EGP | 4.42 | 12 |
+| 5 | Sunday | 11:00–11:59 | $8.37 | **245.87 EGP** | 346.08 EGP | 232.98 EGP | 3.50 | 12 |
+| 6 | Monday | 03:00–03:59 | $8.33 | **244.09 EGP** | 275.62 EGP | 231.27 EGP | 2.67 | 3 |
 | 7 | Sunday | 08:00–08:59 | $8.32 | **243.26 EGP** | 346.08 EGP | 230.47 EGP | 2.17 | 12 |
 | 8 | Sunday | 19:00–19:59 | $8.29 | **241.92 EGP** | 322.91 EGP | 229.17 EGP | 5.50 | 12 |
 | 9 | Sunday | 18:00–18:59 | $8.24 | **239.91 EGP** | 322.91 EGP | 227.22 EGP | 4.17 | 12 |
@@ -45,7 +45,7 @@
 | 6 | Sunday | 04:00–04:59 | $26.39 | **657.78 EGP** | 1124.30 EGP | 617.17 EGP | 3.67 | 12 |
 | 7 | Sunday | 03:00–03:59 | $26.25 | **651.15 EGP** | 1124.30 EGP | 610.76 EGP | 4.50 | 12 |
 | 8 | Sunday | 14:00–14:59 | $26.15 | **646.59 EGP** | 753.07 EGP | 606.34 EGP | 5.50 | 12 |
-| 9 | Monday | 03:00–03:59 | $26.00 | **639.57 EGP** | 639.57 EGP | 599.55 EGP | 3.50 | 2 |
+| 9 | Monday | 03:00–03:59 | $26.00 | **639.57 EGP** | 639.57 EGP | 599.55 EGP | 2.33 | 3 |
 | 10 | Sunday | 17:00–17:59 | $26.00 | **639.57 EGP** | 734.15 EGP | 599.55 EGP | 4.17 | 12 |
 
 ### 9000 V-Bucks
