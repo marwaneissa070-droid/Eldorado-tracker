@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-12 18:55:09` EET
-- **Total Snapshots Logged:** `2752` (96,312 seller-slot rows across `10` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-12 19:00:21` EET
+- **Total Snapshots Logged:** `2753` (96,347 seller-slot rows across `10` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -25,7 +25,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Sunday | 04:00–04:59 | $21.93 | **667.25 EGP** | 1048.73 EGP | 633.49 EGP | 2.42 | 12 |
 | 2 | Monday | 05:00–05:59 | $20.30 | **590.17 EGP** | 857.20 EGP | 558.92 EGP | 4.42 | 12 |
-| 3 | Saturday | 19:00–19:59 | $19.62 | **557.93 EGP** | 717.69 EGP | 527.73 EGP | 4.58 | 12 |
+| 3 | Saturday | 19:00–19:59 | $19.20 | **537.80 EGP** | 717.69 EGP | 508.26 EGP | 4.69 | 13 |
 | 4 | Sunday | 05:00–05:59 | $18.92 | **524.75 EGP** | 857.20 EGP | 495.63 EGP | 4.08 | 12 |
 | 5 | Sunday | 03:00–03:59 | $18.76 | **517.14 EGP** | 1048.73 EGP | 488.27 EGP | 3.83 | 12 |
 | 6 | Sunday | 06:00–06:59 | $18.01 | **481.83 EGP** | 857.20 EGP | 454.11 EGP | 1.08 | 12 |
@@ -44,7 +44,7 @@
 | 5 | Monday | 02:00–02:59 | $27.76 | **723.00 EGP** | 1301.64 EGP | 680.27 EGP | 4.00 | 12 |
 | 6 | Monday | 01:00–01:59 | $27.55 | **712.67 EGP** | 828.73 EGP | 670.28 EGP | 3.83 | 12 |
 | 7 | Monday | 05:00–05:59 | $27.34 | **702.70 EGP** | 1301.64 EGP | 660.63 EGP | 5.33 | 12 |
-| 8 | Saturday | 19:00–19:59 | $27.25 | **698.88 EGP** | 1301.64 EGP | 656.93 EGP | 5.50 | 12 |
+| 8 | Saturday | 19:00–19:59 | $26.80 | **677.58 EGP** | 1301.64 EGP | 636.33 EGP | 5.38 | 13 |
 | 9 | Sunday | 23:00–23:59 | $26.47 | **661.99 EGP** | 828.73 EGP | 621.25 EGP | 4.00 | 12 |
 | 10 | Sunday | 04:00–04:59 | $26.39 | **657.78 EGP** | 1124.30 EGP | 617.17 EGP | 3.67 | 12 |
 
