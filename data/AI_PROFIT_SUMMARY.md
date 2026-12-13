@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-13 04:40:08` EET
-- **Total Snapshots Logged:** `2869` (100,407 seller-slot rows across `11` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-13 04:45:11` EET
+- **Total Snapshots Logged:** `2870` (100,442 seller-slot rows across `11` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -9,7 +9,7 @@
 ### 800 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Sunday | 04:00–04:59 | $10.08 | **326.72 EGP** | 1268.73 EGP | 311.20 EGP | 2.90 | 21 |
+| 1 | Sunday | 04:00–04:59 | $9.89 | **317.95 EGP** | 1268.73 EGP | 302.71 EGP | 3.00 | 22 |
 | 2 | Monday | 07:00–07:59 | $9.50 | **299.07 EGP** | 346.08 EGP | 284.45 EGP | 2.58 | 12 |
 | 3 | Sunday | 12:00–12:59 | $9.40 | **294.50 EGP** | 464.78 EGP | 280.03 EGP | 4.17 | 12 |
 | 4 | Monday | 03:00–03:59 | $8.83 | **267.66 EGP** | 559.37 EGP | 254.07 EGP | 3.67 | 12 |
@@ -25,7 +25,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Monday | 05:00–05:59 | $20.30 | **590.17 EGP** | 857.20 EGP | 558.92 EGP | 4.42 | 12 |
 | 2 | Sunday | 05:00–05:59 | $18.92 | **524.75 EGP** | 857.20 EGP | 495.63 EGP | 4.08 | 12 |
-| 3 | Sunday | 04:00–04:59 | $18.56 | **507.52 EGP** | 1048.73 EGP | 478.96 EGP | 2.81 | 21 |
+| 3 | Sunday | 04:00–04:59 | $18.39 | **499.45 EGP** | 1048.73 EGP | 471.15 EGP | 3.00 | 22 |
 | 4 | Sunday | 06:00–06:59 | $18.01 | **481.83 EGP** | 857.20 EGP | 454.11 EGP | 1.08 | 12 |
 | 5 | Sunday | 08:00–08:59 | $17.11 | **438.95 EGP** | 575.35 EGP | 412.62 EGP | 3.33 | 12 |
 | 6 | Sunday | 14:00–14:59 | $17.07 | **437.30 EGP** | 575.82 EGP | 411.02 EGP | 4.42 | 12 |
