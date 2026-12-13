@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-13 13:45:14` EET
-- **Total Snapshots Logged:** `2978` (104,222 seller-slot rows across `11` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-13 13:50:10` EET
+- **Total Snapshots Logged:** `2979` (104,257 seller-slot rows across `11` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -56,7 +56,7 @@
 | 3 | Sunday | 06:00–06:59 | $53.20 | **1336.00 EGP** | 1936.48 EGP | 1254.12 EGP | 2.04 | 24 |
 | 4 | Monday | 05:00–05:59 | $52.38 | **1297.03 EGP** | 2130.38 EGP | 1216.41 EGP | 3.67 | 12 |
 | 5 | Sunday | 05:00–05:59 | $52.11 | **1284.22 EGP** | 1936.48 EGP | 1204.02 EGP | 3.21 | 24 |
-| 6 | Sunday | 13:00–13:59 | $51.94 | **1276.15 EGP** | 1936.48 EGP | 1196.21 EGP | 2.82 | 22 |
+| 6 | Sunday | 13:00–13:59 | $51.63 | **1261.80 EGP** | 1936.48 EGP | 1182.34 EGP | 2.96 | 23 |
 | 7 | Sunday | 10:00–10:59 | $50.54 | **1210.17 EGP** | 1936.48 EGP | 1132.38 EGP | 2.12 | 24 |
 | 8 | Thursday | 03:00–03:59 | $50.16 | **1192.12 EGP** | 1421.01 EGP | 1114.92 EGP | 1.00 | 12 |
 | 9 | Thursday | 04:00–04:59 | $49.56 | **1163.98 EGP** | 1421.01 EGP | 1087.70 EGP | 3.67 | 12 |
@@ -73,5 +73,5 @@
 | 6 | Sunday | 14:00–14:59 | $58.33 | **1108.37 EGP** | 1187.47 EGP | 1018.60 EGP | 3.83 | 12 |
 | 7 | Thursday | 02:00–02:59 | $58.04 | **1094.70 EGP** | 1839.14 EGP | 1005.37 EGP | 2.75 | 12 |
 | 8 | Sunday | 11:00–11:59 | $56.84 | **1037.87 EGP** | 1660.38 EGP | 950.39 EGP | 3.00 | 24 |
-| 9 | Sunday | 13:00–13:59 | $56.11 | **1003.44 EGP** | 1660.38 EGP | 917.08 EGP | 2.77 | 22 |
-| 10 | Monday | 08:00–08:59 | $56.08 | **1002.24 EGP** | 1092.88 EGP | 915.93 EGP | 0.58 | 12 |
+| 9 | Monday | 08:00–08:59 | $56.08 | **1002.24 EGP** | 1092.88 EGP | 915.93 EGP | 0.58 | 12 |
+| 10 | Sunday | 15:00–15:59 | $55.95 | **995.78 EGP** | 1187.47 EGP | 909.67 EGP | 3.33 | 12 |
