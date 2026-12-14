@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-14 02:30:12` EET
-- **Total Snapshots Logged:** `3131` (109,577 seller-slot rows across `12` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-14 02:35:14` EET
+- **Total Snapshots Logged:** `3132` (109,612 seller-slot rows across `12` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -18,7 +18,7 @@
 | 7 | Sunday | 12:00–12:59 | $7.50 | **204.47 EGP** | 464.78 EGP | 192.93 EGP | 4.79 | 24 |
 | 8 | Sunday | 03:00–03:59 | $7.41 | **200.65 EGP** | 1268.73 EGP | 189.24 EGP | 4.33 | 24 |
 | 9 | Sunday | 08:00–08:59 | $7.15 | **188.05 EGP** | 346.08 EGP | 177.05 EGP | 2.33 | 24 |
-| 10 | Monday | 02:00–02:59 | $7.11 | **186.22 EGP** | 322.91 EGP | 175.27 EGP | 3.47 | 19 |
+| 10 | Sunday | 16:00–16:59 | $7.09 | **185.43 EGP** | 322.91 EGP | 174.52 EGP | 3.75 | 24 |
 
 ### 2400 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
@@ -42,7 +42,7 @@
 | 3 | Monday | 03:00–03:59 | $28.26 | **746.64 EGP** | 1301.64 EGP | 703.14 EGP | 3.17 | 12 |
 | 4 | Monday | 05:00–05:59 | $27.34 | **702.70 EGP** | 1301.64 EGP | 660.63 EGP | 5.33 | 12 |
 | 5 | Sunday | 05:00–05:59 | $25.68 | **624.30 EGP** | 1124.30 EGP | 584.78 EGP | 3.92 | 24 |
-| 6 | Monday | 02:00–02:59 | $25.64 | **622.32 EGP** | 1301.64 EGP | 582.86 EGP | 3.84 | 19 |
+| 6 | Monday | 02:00–02:59 | $25.48 | **614.91 EGP** | 1301.64 EGP | 575.69 EGP | 3.85 | 20 |
 | 7 | Monday | 04:00–04:59 | $24.74 | **579.91 EGP** | 828.73 EGP | 541.83 EGP | 2.75 | 12 |
 | 8 | Saturday | 19:00–19:59 | $24.50 | **568.53 EGP** | 1301.64 EGP | 530.83 EGP | 4.04 | 24 |
 | 9 | Monday | 01:00–01:59 | $24.44 | **565.58 EGP** | 828.73 EGP | 527.97 EGP | 3.71 | 24 |
