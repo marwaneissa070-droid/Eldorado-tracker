@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-20 13:55:14` EET
-- **Total Snapshots Logged:** `4993` (174,742 seller-slot rows across `18` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-20 14:00:21` EET
+- **Total Snapshots Logged:** `4994` (174,777 seller-slot rows across `18` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -31,7 +31,7 @@
 | 6 | Sunday | 05:00–05:59 | $15.38 | **357.47 EGP** | 857.20 EGP | 333.79 EGP | 3.89 | 36 |
 | 7 | Sunday | 06:00–06:59 | $15.25 | **351.05 EGP** | 857.20 EGP | 327.58 EGP | 2.50 | 36 |
 | 8 | Sunday | 07:00–07:59 | $15.14 | **345.99 EGP** | 528.53 EGP | 322.69 EGP | 2.14 | 36 |
-| 9 | Sunday | 14:00–14:59 | $15.12 | **345.04 EGP** | 575.82 EGP | 321.77 EGP | 4.12 | 24 |
+| 9 | Sunday | 14:00–14:59 | $15.05 | **341.96 EGP** | 575.82 EGP | 318.78 EGP | 4.08 | 25 |
 | 10 | Monday | 06:00–06:59 | $14.89 | **333.97 EGP** | 812.28 EGP | 311.06 EGP | 4.54 | 24 |
 
 ### 4500 V-Bucks
@@ -45,14 +45,14 @@
 | 6 | Sunday | 05:00–05:59 | $24.44 | **565.94 EGP** | 1124.30 EGP | 528.32 EGP | 4.00 | 36 |
 | 7 | Monday | 01:00–01:59 | $24.44 | **565.58 EGP** | 828.73 EGP | 527.97 EGP | 3.71 | 24 |
 | 8 | Sunday | 17:00–17:59 | $24.24 | **556.34 EGP** | 734.15 EGP | 519.03 EGP | 3.79 | 24 |
-| 9 | Sunday | 14:00–14:59 | $24.12 | **550.86 EGP** | 753.07 EGP | 513.73 EGP | 3.71 | 24 |
-| 10 | Sunday | 15:00–15:59 | $24.12 | **550.70 EGP** | 734.15 EGP | 513.58 EGP | 2.38 | 24 |
+| 9 | Sunday | 15:00–15:59 | $24.12 | **550.70 EGP** | 734.15 EGP | 513.58 EGP | 2.38 | 24 |
+| 10 | Sunday | 03:00–03:59 | $24.12 | **550.49 EGP** | 1124.30 EGP | 513.37 EGP | 4.81 | 36 |
 
 ### 9000 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Monday | 06:00–06:59 | $49.65 | **1167.98 EGP** | 2130.38 EGP | 1091.57 EGP | 3.33 | 24 |
-| 2 | Sunday | 14:00–14:59 | $49.24 | **1148.69 EGP** | 2130.38 EGP | 1072.90 EGP | 2.62 | 24 |
+| 2 | Sunday | 14:00–14:59 | $48.85 | **1130.26 EGP** | 2130.38 EGP | 1055.08 EGP | 2.80 | 25 |
 | 3 | Sunday | 06:00–06:59 | $48.58 | **1117.58 EGP** | 1936.48 EGP | 1042.81 EGP | 2.53 | 36 |
 | 4 | Sunday | 05:00–05:59 | $48.51 | **1114.20 EGP** | 1936.48 EGP | 1039.53 EGP | 3.11 | 36 |
 | 5 | Monday | 05:00–05:59 | $47.52 | **1067.43 EGP** | 2130.38 EGP | 994.29 EGP | 3.83 | 24 |
