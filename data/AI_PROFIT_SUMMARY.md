@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-20 03:50:16` EET
-- **Total Snapshots Logged:** `4872` (170,508 seller-slot rows across `18` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-20 03:55:15` EET
+- **Total Snapshots Logged:** `4873` (170,543 seller-slot rows across `18` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -28,7 +28,7 @@
 | 3 | Sunday | 05:00–05:59 | $16.30 | **400.71 EGP** | 857.20 EGP | 375.62 EGP | 4.04 | 24 |
 | 4 | Sunday | 06:00–06:59 | $15.78 | **376.39 EGP** | 857.20 EGP | 352.10 EGP | 2.17 | 24 |
 | 5 | Saturday | 19:00–19:59 | $15.66 | **370.66 EGP** | 717.69 EGP | 346.55 EGP | 3.72 | 36 |
-| 6 | Sunday | 03:00–03:59 | $15.60 | **367.77 EGP** | 1048.73 EGP | 343.76 EGP | 3.94 | 35 |
+| 6 | Sunday | 03:00–03:59 | $15.56 | **365.65 EGP** | 1048.73 EGP | 341.71 EGP | 3.97 | 36 |
 | 7 | Sunday | 08:00–08:59 | $15.38 | **357.55 EGP** | 575.35 EGP | 333.87 EGP | 3.58 | 24 |
 | 8 | Sunday | 12:00–12:59 | $15.26 | **351.78 EGP** | 575.82 EGP | 328.29 EGP | 3.92 | 24 |
 | 9 | Sunday | 14:00–14:59 | $15.12 | **345.04 EGP** | 575.82 EGP | 321.77 EGP | 4.12 | 24 |
@@ -46,7 +46,7 @@
 | 7 | Monday | 01:00–01:59 | $24.44 | **565.58 EGP** | 828.73 EGP | 527.97 EGP | 3.71 | 24 |
 | 8 | Sunday | 04:00–04:59 | $24.25 | **556.79 EGP** | 1124.30 EGP | 519.47 EGP | 4.21 | 24 |
 | 9 | Sunday | 17:00–17:59 | $24.24 | **556.34 EGP** | 734.15 EGP | 519.03 EGP | 3.79 | 24 |
-| 10 | Sunday | 03:00–03:59 | $24.20 | **554.30 EGP** | 1124.30 EGP | 517.06 EGP | 4.77 | 35 |
+| 10 | Sunday | 14:00–14:59 | $24.12 | **550.86 EGP** | 753.07 EGP | 513.73 EGP | 3.71 | 24 |
 
 ### 9000 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
