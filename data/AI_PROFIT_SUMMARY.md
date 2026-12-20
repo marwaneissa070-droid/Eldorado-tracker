@@ -1,7 +1,7 @@
 # Eldorado V-Bucks Market Intelligence Summary (EET)
 
-- **Coverage:** `2026-12-03 05:06:34` to `2026-12-20 04:00:20` EET
-- **Total Snapshots Logged:** `4874` (170,578 seller-slot rows across `18` calendar days)
+- **Coverage:** `2026-12-03 05:06:34` to `2026-12-20 04:05:13` EET
+- **Total Snapshots Logged:** `4875` (170,613 seller-slot rows across `18` calendar days)
 - **Profit Basis:** Page-1 Cutoff Price (Slot 7) after 5% seller fee, withdrawal drag ($250 batch), and EGP pack costs (`800=150`, `2400=370`, `4500=590`, `9000=1180`, `12500=1650` EGP)
 
 ## Top 10 Highest-Profit Windows Per Pack (Day × Hour EET)
@@ -9,7 +9,7 @@
 ### 800 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Sunday | 04:00–04:59 | $9.40 | **294.48 EGP** | 1268.73 EGP | 280.01 EGP | 3.16 | 25 |
+| 1 | Sunday | 04:00–04:59 | $9.27 | **288.30 EGP** | 1268.73 EGP | 274.03 EGP | 3.08 | 26 |
 | 2 | Monday | 08:00–08:59 | $9.13 | **281.98 EGP** | 984.99 EGP | 267.93 EGP | 2.79 | 24 |
 | 3 | Monday | 06:00–06:59 | $8.73 | **262.73 EGP** | 984.99 EGP | 249.30 EGP | 3.00 | 24 |
 | 4 | Monday | 07:00–07:59 | $7.60 | **209.21 EGP** | 346.08 EGP | 197.53 EGP | 2.79 | 24 |
@@ -23,7 +23,7 @@
 ### 2400 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Sunday | 04:00–04:59 | $17.91 | **476.79 EGP** | 1048.73 EGP | 449.23 EGP | 3.04 | 25 |
+| 1 | Sunday | 04:00–04:59 | $17.79 | **471.29 EGP** | 1048.73 EGP | 443.91 EGP | 2.96 | 26 |
 | 2 | Monday | 05:00–05:59 | $17.01 | **434.56 EGP** | 857.20 EGP | 408.37 EGP | 3.79 | 24 |
 | 3 | Sunday | 05:00–05:59 | $16.30 | **400.71 EGP** | 857.20 EGP | 375.62 EGP | 4.04 | 24 |
 | 4 | Sunday | 06:00–06:59 | $15.78 | **376.39 EGP** | 857.20 EGP | 352.10 EGP | 2.17 | 24 |
@@ -46,7 +46,7 @@
 | 7 | Monday | 01:00–01:59 | $24.44 | **565.58 EGP** | 828.73 EGP | 527.97 EGP | 3.71 | 24 |
 | 8 | Sunday | 17:00–17:59 | $24.24 | **556.34 EGP** | 734.15 EGP | 519.03 EGP | 3.79 | 24 |
 | 9 | Sunday | 14:00–14:59 | $24.12 | **550.86 EGP** | 753.07 EGP | 513.73 EGP | 3.71 | 24 |
-| 10 | Sunday | 04:00–04:59 | $24.12 | **550.83 EGP** | 1124.30 EGP | 513.70 EGP | 4.24 | 25 |
+| 10 | Sunday | 15:00–15:59 | $24.12 | **550.70 EGP** | 734.15 EGP | 513.58 EGP | 2.38 | 24 |
 
 ### 9000 V-Bucks
 | Rank | Day (EET) | Hour (EET) | Avg Page-1 Cutoff | Avg Payoneer Profit | Max Payoneer Profit | Avg USDC Profit | Avg Turnover | Samples |
